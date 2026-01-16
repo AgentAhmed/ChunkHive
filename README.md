@@ -58,3 +58,45 @@ CodeAtlas provides:
 ## 🧩 Architecture Overview
 
 
+---
+
+## 📦 Output Schema (Simplified)
+
+```json
+{
+  "chunk_id": "ts_123_456",
+  "file_path": "src/example.py",
+  "chunk_type": "function",
+  "language": "python",
+  "code": "...",
+  "ast": {
+    "name": "my_function",
+    "parent": "MyClass"
+  },
+  "span": {
+    "start_byte": 123,
+    "end_byte": 456,
+    "start_line": 10,
+    "end_line": 25
+  },
+  "metadata": {
+    "byte_accuracy": "exact_bytes"
+  }
+}
+
+
+🛠 Use Cases
+
+Code embedding model training
+
+RAG pipelines
+
+Agentic AI systems
+
+Code search & navigation
+
+QA dataset generation
+
+Static analysis & tooling
+
+
