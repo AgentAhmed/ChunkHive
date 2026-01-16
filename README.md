@@ -85,18 +85,5 @@ CodeAtlas provides:
 }
 
 
-🛠 Use Cases
-
-Code embedding model training
-
-RAG pipelines
-
-Agentic AI systems
-
-Code search & navigation
-
-QA dataset generation
-
-Static analysis & tooling
 
 
