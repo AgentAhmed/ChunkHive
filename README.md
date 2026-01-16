@@ -58,11 +58,10 @@ CodeAtlas provides:
 ## 🧩 Architecture Overview
 
 
----
+
 
 ## 📦 Output Schema (Simplified)
 
-```json
 {
   "chunk_id": "ts_123_456",
   "file_path": "src/example.py",
@@ -85,5 +84,21 @@ CodeAtlas provides:
 }
 
 
+🛠 Use Cases
 
+Code embedding model training
+
+RAG pipelines
+
+Agentic AI systems
+
+Code search & navigation
+
+QA dataset generation
+
+Static analysis & tooling
+
+📜 License
+
+Apache License 2.0 — free to use, modify, and distribute, including commercial use.
 
