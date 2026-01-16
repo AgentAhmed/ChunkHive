@@ -58,10 +58,11 @@ CodeAtlas provides:
 ## 🧩 Architecture Overview
 
 
-
+---
 
 ## 📦 Output Schema (Simplified)
 
+```json
 {
   "chunk_id": "ts_123_456",
   "file_path": "src/example.py",
@@ -82,6 +83,9 @@ CodeAtlas provides:
     "byte_accuracy": "exact_bytes"
   }
 }
+
+```
+
 
 
 🛠 Use Cases
