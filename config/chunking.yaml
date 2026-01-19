@@ -1,0 +1,25 @@
+# Hybrid Chunking Configuration
+language: python
+max_chunk_size: 1800
+chunk_overlap: 0
+preserve_functions: true
+preserve_classes: true
+
+# Parser selection
+enable_ast: true
+enable_tree_sitter: true
+enable_agentic_analysis: true
+
+# Tree-sitter settings
+tree_sitter:
+  build_grammars: true
+  grammar_cache: "data/cache/tree_sitter"
+  languages: ["python"]
+
+# Filtering
+filter_keywords: true
+keywords: ["agent", "tool", "chain", "memory", "prompt", "llm", "retrieval", "callback"]
+
+# Output
+output_format: "jsonl"
+compress_output: false

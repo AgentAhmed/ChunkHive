@@ -143,6 +143,7 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+codeatlas/
 
 # Spyder project settings
 .spyderproject
