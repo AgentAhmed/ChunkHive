@@ -1,4 +1,4 @@
-# CodeAtlas
+# ChunkHive
 
 **Semantic, hierarchical code chunking for AI systems**
 
@@ -10,7 +10,7 @@ with byte-level precision and preserved hierarchy.
 
 ---
 
-## 🚀 Why CodeAtlas?
+## 🚀 Why ChunkHive?
 
 Modern AI systems need **more than naive text splitting**.
 
