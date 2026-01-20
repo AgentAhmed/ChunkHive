@@ -10,10 +10,18 @@ pydantic==2.6.1
 requests
 beautifulsoup4
 toml==0.10.2
+tree-sitter-java 
+tree-sitter-c-sharp 
+tree-sitter-typescript
+tree-sitter-javascript
+tree-sitter-cpp
 
 # # Optional dependencies (needed  for web scraping / Markdown processing)
 # trafilatura
 # markdownify
 # networkx  # For dependency analysis (optional)
 # nbformat  # For Jupyter notebooks (optional)
+
+# CLI dependency
+typer
 

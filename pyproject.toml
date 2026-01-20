@@ -1,0 +1,40 @@
+[project]
+name = "chunkhive"
+version = "0.1.2"
+description = "Hierarchical, semantic code chunking for AI systems"
+readme = "README.md"
+license = "Apache-2.0"
+authors = [
+    {name = "ChunkHive", email = "contact@chunkhive.ai"}
+]
+requires-python = ">=3.8"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+]
+dependencies = [
+    "tree-sitter>=0.20.0",
+    "tree-sitter-python>=0.20.0",
+    "typer>=0.9.0",
+]
+
+[project.optional-dependencies]
+javascript = ["tree-sitter-javascript>=0.20.0"]
+all = ["tree-sitter-javascript>=0.20.0"]
+
+[project.urls]
+Homepage = "https://github.com/AgentAhmed/ChunkHive"
+Documentation = "https://github.com/AgentAhmed/ChunkHive#readme"
+Issues = "https://github.com/AgentAhmed/ChunkHive/issues"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+chunkhive = "chunkhive.cli:app"  

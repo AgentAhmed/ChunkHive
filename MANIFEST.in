@@ -1,0 +1,8 @@
+include README.md
+include LICENSE
+include pyproject.toml
+include setup.py
+include requirements.txt
+recursive-include src/codeatlas *.py
+recursive-include examples *.py
+recursive-include tests *.py
