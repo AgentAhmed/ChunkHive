@@ -1,8 +1,8 @@
-# chunkhive
+# ChunkHive
 
 **Semantic, hierarchical code chunking for AI systems**
 
-Chunkhive is a production-grade code chunking engine designed for modern AI workflows such as
+ChunkHive is a production-grade code chunking engine designed for modern AI workflows such as
 code embeddings, retrieval-augmented generation (RAG), agentic systems, and dataset synthesis.
 
 It converts raw repositories into **clean, structured, semantically accurate chunks**
@@ -10,7 +10,7 @@ with byte-level precision and preserved hierarchy.
 
 ---
 
-## 🚀 Why chunkhive?
+## 🚀 Why ChunkHive?
 
 Modern AI systems need **more than naive text splitting**.
 
