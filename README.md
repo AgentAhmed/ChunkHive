@@ -1,8 +1,8 @@
-# ChunkHive
+# chunkhive
 
 **Semantic, hierarchical code chunking for AI systems**
 
-CodeAtlas is a production-grade code chunking engine designed for modern AI workflows such as
+Chunkhive is a production-grade code chunking engine designed for modern AI workflows such as
 code embeddings, retrieval-augmented generation (RAG), agentic systems, and dataset synthesis.
 
 It converts raw repositories into **clean, structured, semantically accurate chunks**
@@ -10,11 +10,11 @@ with byte-level precision and preserved hierarchy.
 
 ---
 
-## 🚀 Why ChunkHive?
+## 🚀 Why chunkhive?
 
 Modern AI systems need **more than naive text splitting**.
 
-CodeAtlas provides:
+chunkhive provides:
 - AST-first semantic correctness
 - Hierarchical structure awareness
 - Byte-accurate spans
@@ -55,7 +55,15 @@ CodeAtlas provides:
 
 ---
 
-## 🧩 Architecture Overview
+## 📦 Installation
+
+```bash
+pip install chunkhive
+
+
+[![PyPI](https://img.shields.io/pypi/v/chunkhive)](https://pypi.org/project/chunkhive/)
+[![Python](https://img.shields.io/pypi/pyversions/chunkhive)](https://pypi.org/project/chunkhive/)
+[![License](https://img.shields.io/pypi/l/chunkhive)](https://pypi.org/project/chunkhive/)
 
 
 ---
@@ -85,7 +93,6 @@ CodeAtlas provides:
 }
 
 ```
-
 
 
 🛠 Use Cases
