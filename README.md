@@ -46,7 +46,8 @@ chunkhive provides:
 ---
 
 ## 🔄 Multi-Language Support
-# ✅ Currently Supported:
+
+### Currently Supported:
 Python: Full AST parsing with decorators, imports, docstrings
 
 Markdown/RST: Documentation chunking with code block detection
@@ -55,7 +56,7 @@ Configuration Files: JSON, YAML, TOML, INI, Dockerfiles
 
 Text Files: README, LICENSE, requirements.txt, scripts
 
-# 🔄 Coming Soon:
+### 🔄 Coming Soon:
 JavaScript/TypeScript 
 
 C++/Java/Go
@@ -99,37 +100,37 @@ pip install chunkhive
 
 ## Quick Start
 
-# Basic usage (creates in current directory)
+### Basic usage (creates in current directory)
 chunkhive chunk local ./my_project
 
-# With output directory
+### With output directory
 chunkhive chunk local ./my_project -o ./output
 
-# With custom name and statistics
+### With custom name and statistics
 chunkhive chunk local ./my_project --name my_dataset --stats
 
-# Clone and chunk any GitHub repository
+### Clone and chunk any GitHub repository
 chunkhive chunk repo https://github.com/user/repo
 
-# With filtering and limits
+### With filtering and limits
 chunkhive chunk repo https://github.com/langchain-ai/langchain \
   --extensions .py,.md \
   --max-files 100 \
   --name langchain_chunks
 
-# Single File Processing
+### Single File Processing
 chunkhive chunk file example.py
 chunkhive chunk file example.py -o ./chunks.jsonl --stats
 
 ## Repository Analysis
-# Analyze repository metadata
+### Analyze repository metadata
 chunkhive analyze https://github.com/crewAIInc/crewAI
 chunkhive analyze ./local/repo --output analysis.json
 
-# Show Examples
+### Show Examples
 chunkhive examples
 
-# Check Version & Info
+### Check Version & Info
 
 chunkhive version    # Show current version
 chunkhive info       # Show system information
