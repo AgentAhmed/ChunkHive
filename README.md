@@ -45,41 +45,112 @@ chunkhive provides:
 
 ---
 
+## 🔄 Multi-Language Support
+# ✅ Currently Supported:
+Python: Full AST parsing with decorators, imports, docstrings
+
+Markdown/RST: Documentation chunking with code block detection
+
+Configuration Files: JSON, YAML, TOML, INI, Dockerfiles
+
+Text Files: README, LICENSE, requirements.txt, scripts
+
+# 🔄 Coming Soon:
+JavaScript/TypeScript 
+
+C++/Java/Go
+
 ## 🗂 Supported Chunk Types
 
-- module
-- class
-- method
-- function
-- documentation
+module
 
----
+class
+
+method
+
+function
+
+documentation
+
+configuration (JSON, YAML, TOML)
+
+text
+
+imports
+
+## 🏢 Production Features
+Deterministic IDs: Same code → same chunk ID across runs
+
+Progress Indicators: Real-time processing feedback
+
+Error Resilience: Graceful handling of malformed code
+
+Statistics Generation: Detailed analytics and metrics
+
+Batch Processing: Process multiple repositories from config file
+
+Permission Handling: Intelligent output path resolution
+
+
 
 ## 📦 Installation
 
-```bash
 pip install chunkhive
 
+## Quick Start
 
-[![PyPI](https://img.shields.io/pypi/v/chunkhive)](https://pypi.org/project/chunkhive/)
-[![Python](https://img.shields.io/pypi/pyversions/chunkhive)](https://pypi.org/project/chunkhive/)
-[![License](https://img.shields.io/pypi/l/chunkhive)](https://pypi.org/project/chunkhive/)
+# Basic usage (creates in current directory)
+chunkhive chunk local ./my_project
 
+# With output directory
+chunkhive chunk local ./my_project -o ./output
 
----
+# With custom name and statistics
+chunkhive chunk local ./my_project --name my_dataset --stats
+
+# Clone and chunk any GitHub repository
+chunkhive chunk repo https://github.com/user/repo
+
+# With filtering and limits
+chunkhive chunk repo https://github.com/langchain-ai/langchain \
+  --extensions .py,.md \
+  --max-files 100 \
+  --name langchain_chunks
+
+# Single File Processing
+chunkhive chunk file example.py
+chunkhive chunk file example.py -o ./chunks.jsonl --stats
+
+## Repository Analysis
+# Analyze repository metadata
+chunkhive analyze https://github.com/crewAIInc/crewAI
+chunkhive analyze ./local/repo --output analysis.json
+
+# Show Examples
+chunkhive examples
+
+# Check Version & Info
+
+chunkhive version    # Show current version
+chunkhive info       # Show system information
+
 
 ## 📦 Output Schema (Simplified)
 
 ```json
 {
-  "chunk_id": "ts_123_456",
+  "chunk_id": "primary_a1b2c3d4",
   "file_path": "src/example.py",
   "chunk_type": "function",
   "language": "python",
   "code": "...",
   "ast": {
     "name": "my_function",
-    "parent": "MyClass"
+    "parent": "MyClass",
+    "symbol_type": "function",
+    "docstring": "Function documentation",
+    "decorators": ["@decorator"],
+    "imports": ["import module"]
   },
   "span": {
     "start_byte": 123,
@@ -87,15 +158,30 @@ pip install chunkhive
     "start_line": 10,
     "end_line": 25
   },
+  "hierarchy": {
+    "parent_id": "parent_chunk_id",
+    "children_ids": ["child1", "child2"],
+    "depth": 2,
+    "is_primary": true
+  },
   "metadata": {
-    "byte_accuracy": "exact_bytes"
+    "byte_accuracy": "exact_bytes",
+    "repo_info": {
+      "agentic_detection": {"langchain": "usage"},
+      "dependencies": {"python_packages": ["pandas", "numpy"]},
+      "git": {"remote_url": "https://github.com/user/repo"},
+      "structure": {"file_types": {".py": 50, ".md": 10}}
+    },
+    "repository_context": {
+      "similar_files": ["src/other.py"],
+      "total_similar_files": 5
+    }
   }
 }
 
 ```
 
-
-🛠 Use Cases
+## 🛠 Use Cases
 
 Code embedding model training
 
@@ -109,7 +195,12 @@ QA dataset generation
 
 Static analysis & tooling
 
-📜 License
+Enterprise codebase intelligence
+
+AI training data generation
+
+
+## 📜 License
 
 Apache License 2.0 — free to use, modify, and distribute, including commercial use.
 
