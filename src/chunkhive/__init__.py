@@ -5,7 +5,7 @@ chunkhive: Semantic, hierarchical code chunking for AI systems
 Public API for the chunkhive package.
 """
 
-__version__ = "0.1.0"
+__version__ = "0.1.8"
 
 # Import Path at module level
 from pathlib import Path

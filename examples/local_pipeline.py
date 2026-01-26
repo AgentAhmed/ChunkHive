@@ -1,35 +1,3 @@
-"""
-Local Codebase Pipeline Runner - Processes local codebases for dataset creation.
-
-This is the main entry point for processing LOCAL CODEBASES (not Git repos).
-It orchestrates the entire chunking pipeline for local files, handling both
-code files and documentation with intelligent fallback strategies.
-
-ARCHITECTURE POSITION:
-    - Local Pipeline Orchestrator: Coordinates local file processing
-    - Fallback Handler: Intelligent fallback from code to documentation
-    - Dataset Exporter: Creates final JSONL datasets with statistics
-
-KEY FEATURES:
-    1. Unified processing of Python files and documentation
-    2. Intelligent fallback (failed code chunking → documentation chunking)
-    3. Hierarchical chunking for Python files
-    4. Documentation-aware chunking for markdown/text files
-    5. Dataset statistics and metadata generation
-
-DATA FLOW:
-    Local files → Type detection → Python chunking (or fallback) → 
-    Documentation chunking → JSONL export → Statistics
-
-USE CASES:
-    - Processing locally saved code examples
-    - Creating datasets from example repositories
-    - Testing chunking strategies on local files
-
-USAGE:
-    python local_pipeline.py --name crewai_examples --include crewai
-    python local_pipeline.py --name test_dataset --exclude large_repos
-"""
 
 from pathlib import Path
 import json

@@ -1,37 +1,3 @@
-"""
-Git Repository Pipeline Runner - Processes Git repositories at scale.
-
-This is the main entry point for processing GIT REPOSITORIES. It provides
-enhanced features for repository analysis, including git metadata extraction,
-agentic framework detection, and comprehensive statistics generation.
-
-ARCHITECTURE POSITION:
-    - Repository Pipeline Orchestrator: Coordinates Git repo processing
-    - Enhanced Metadata Collector: Extracts git history and agentic patterns
-    - Production Pipeline: Handles large repositories with performance tracking
-
-KEY FEATURES:
-    1. Complete repository processing with git metadata
-    2. Extension-aware filtering (None = full repository)
-    3. Performance tracking (files/sec, chunks/sec)
-    4. Agentic framework detection (via RepoMetadataExtractor)
-    5. Comprehensive output (JSONL chunks + metadata + statistics)
-
-DATA FLOW:
-    Repo URL → Clone → Metadata extraction → File listing → Chunking →
-    Enhanced export → Statistics → Comprehensive output package
-
-USE CASES:
-    - Processing complete Git repositories for training data
-    - Creating agentic-aware datasets
-    - Benchmarking chunking performance
-    - Production dataset generation
-
-USAGE:
-    python repo_pipeline.py single https://github.com/crewAIInc/crewAI
-    python repo_pipeline.py single https://github.com/autogen/autogen --extensions .py .md
-    python repo_pipeline.py single https://github.com/langchain --max-files 1000
-"""
 
 from pathlib import Path
 import json

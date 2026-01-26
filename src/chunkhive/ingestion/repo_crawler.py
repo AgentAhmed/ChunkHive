@@ -1,36 +1,3 @@
-"""
-Git Repository Crawler - Intelligent repository cloning and file listing system.
-
-This module serves as the entry point for ingesting Git repositories into our 
-dataset pipeline. It handles cloning, file listing, metadata extraction, and
-statistics generation with multiple strategies for different use cases.
-
-ARCHITECTURE POSITION:
-    - Ingestion Layer: Entry point for Git repositories
-    - File Discovery: Finds and filters repository files
-    - Metadata Collector: Gathers repo-level information
-
-KEY FEATURES:
-    1. Multi-strategy file listing (fast/rich/smart)
-    2. Intelligent binary detection and filtering
-    3. Repository metadata extraction with git history
-    4. Agentic framework detection (through RepoMetadataExtractor)
-    5. Repository statistics and cleanup utilities
-
-DATA FLOW:
-    Repository URL → Clone → File Discovery → Filtering → File Info/Metadata → Output
-
-USE CASES:
-    - FAST: When only file paths are needed (performance-critical)
-    - RICH: When full metadata is required (dataset building)
-    - SMART: Auto-chooses based on needs (balanced approach)
-
-USAGE:
-    crawler = GitCrawler()
-    repo_path = crawler.clone_repository("https://github.com/org/repo.git")
-    files_fast = crawler.list_files_fast(repo_path, extensions={'.py'})
-    files_rich, stats = crawler.list_files_with_info(repo_path)
-"""
 
 import subprocess
 from pathlib import Path

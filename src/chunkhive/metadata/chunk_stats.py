@@ -1,24 +1,4 @@
-"""
-Dataset Statistics Calculator - Computes comprehensive statistics for datasets.
-
-This module analyzes datasets to provide statistical insights into chunk
-distribution, language coverage, AST symbol distribution, and quality metrics.
-These statistics are essential for dataset quality assessment, balancing,
-and optimization.
-
-ARCHITECTURE POSITION:
-    - Analytics Layer: Statistical analysis of datasets
-    - Quality Metrics: Calculates dataset quality indicators
-    - Balance Assessment: Analyzes chunk distribution
-
-KEY METRICS:
-    1. Chunk type distribution (module, class, function, documentation)
-    2. Language distribution (Python, Markdown, JSON, etc.)
-    3. AST symbol distribution (what types of AST nodes are present)
-    4. Docstring coverage (percentage of chunks with docstrings)
-    5. Average code length (character count per chunk)
-"""    
-
+  
 from collections import Counter, defaultdict
 from typing import Iterable, Dict
 

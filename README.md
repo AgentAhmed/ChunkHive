@@ -107,7 +107,9 @@ chunkhive chunk local ./my_project
 chunkhive chunk local ./my_project -o ./output
 
 ### With custom name and statistics
-chunkhive chunk local ./my_project --name my_dataset --stats
+chunkhive chunk local ./my_project --name my_dataset --stats 
+
+chunkhive chunk repo https://github.com/user/repo --name my_dataset --stats  
 
 ### Clone and chunk any GitHub repository
 chunkhive chunk repo https://github.com/user/repo
@@ -116,23 +118,28 @@ chunkhive chunk repo https://github.com/user/repo
 chunkhive chunk repo https://github.com/langchain-ai/langchain \
   --extensions .py,.md \
   --max-files 100 \
-  --name langchain_chunks
+  --name langchain_chunks 
 
 ### Single File Processing
 chunkhive chunk file example.py
+
 chunkhive chunk file example.py -o ./chunks.jsonl --stats
 
 ## Repository Analysis
+
 ### Analyze repository metadata
 chunkhive analyze https://github.com/crewAIInc/crewAI
+
 chunkhive analyze ./local/repo --output analysis.json
 
 ### Show Examples
+
 chunkhive examples
 
 ### Check Version & Info
 
 chunkhive version    # Show current version
+
 chunkhive info       # Show system information
 
 
@@ -204,4 +211,5 @@ AI training data generation
 ## 📜 License
 
 Apache License 2.0 — free to use, modify, and distribute, including commercial use.
+
 

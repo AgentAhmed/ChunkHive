@@ -1,24 +1,4 @@
-"""
-Dataset Metadata Generator - Creates metadata files for datasets.
-
-This module generates standardized metadata files for datasets, capturing
-essential information about the dataset's composition, creation context,
-and chunking strategy. This metadata is crucial for dataset tracking,
-versioning, and reproducibility.
-
-ARCHITECTURE POSITION:
-    - Metadata Layer: Creates standardized dataset metadata
-    - Provenance Tracker: Records dataset creation context
-    - Versioning Support: Enables dataset version management
-
-KEY FEATURES:
-    1. Standardized metadata format across all datasets
-    2. Automatic collection of dataset statistics
-    3. Chunking strategy documentation
-    4. Python environment context
-    5. Creation timestamp for reproducibility
-"""    
-
+  
 import json
 from pathlib import Path
 from datetime import datetime

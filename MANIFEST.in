@@ -2,7 +2,10 @@ include README.md
 include LICENSE
 include pyproject.toml
 include setup.py
-include requirements.txt
-recursive-include src/codeatlas *.py
-recursive-include examples *.py
-recursive-include tests *.py
+include MANIFEST.in
+recursive-include src/chunkhive *
+recursive-include src/chunkhive/chunkers *
+recursive-include src/chunkhive/export *
+recursive-include src/chunkhive/metadata *
+recursive-include src/chunkhive/ingestion *
+recursive-include src/chunkhive/utils *
