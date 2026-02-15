@@ -1,0 +1,83 @@
+{
+  "repository_info": {
+    "name": "langgraph",
+    "dataset_name": "ldeep",
+    "url": "https://github.com/langchain-ai/langgraph",
+    "path": "data\\raw\\repos\\langgraph",
+    "timestamp": "20260213_013229"
+  },
+  "processing_stats": {
+    "total_files": 403,
+    "processed": 403,
+    "failed": 0,
+    "file_types": {
+      ".md": 13,
+      "": 18,
+      ".ipynb": 35,
+      ".py": 246,
+      ".typed": 13,
+      ".toml": 16,
+      ".yml": 5,
+      ".lock": 10,
+      ".json": 24,
+      ".txt": 10,
+      ".js": 1,
+      ".ts": 7,
+      ".mts": 1,
+      ".ambr": 4
+    },
+    "chunk_types": {
+      "documentation": 104,
+      "text": 375,
+      "module": 246,
+      "function": 1329,
+      "class": 894,
+      "method": 1148,
+      "configuration": 47
+    }
+  },
+  "chunk_statistics": {
+    "total_chunks": 4143,
+    "chunk_type_distribution": {
+      "documentation": 104,
+      "text": 375,
+      "module": 246,
+      "function": 1329,
+      "class": 894,
+      "method": 1148,
+      "configuration": 47
+    },
+    "language_distribution": {
+      "markdown": 64,
+      "txt": 1,
+      "text": 386,
+      "unknown": 3,
+      "python": 3630,
+      "toml": 16,
+      "yaml": 5,
+      "bash": 11,
+      "json": 24,
+      "requirements": 3
+    },
+    "ast_symbol_distribution": {
+      "documentation": 104,
+      "text": 375,
+      "module": 246,
+      "function": 1329,
+      "class": 894,
+      "method": 1148,
+      "configuration": 47
+    },
+    "docstring_coverage_ratio": 0.33019551049963797,
+    "average_code_length_chars": 3255.81
+  },
+  "performance": {
+    "total_time_seconds": 59.23,
+    "files_per_second": 6.8,
+    "chunks_per_second": 69.95
+  },
+  "output_files": {
+    "chunks": "data\\processed\\repos\\ldeep_20260213_013229\\ldeep_chunks.jsonl",
+    "metadata": "data\\processed\\repos\\ldeep_20260213_013229\\repository_metadata.json"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "repo_url": "https://github.com/langchain-ai/langgraph",
+  "repository": {
+    "name": "langgraph",
+    "local_path": "data\\raw\\repos\\langgraph",
+    "basic": {
+      "repo_name": "langgraph",
+      "local_path": "data\\raw\\repos\\langgraph",
+      "size_mb": 12.12,
+      "file_count": 412,
+      "extracted_at": "2026-02-13T01:32:28.731916"
+    },
+    "git": {
+      "remote_url": "https://github.com/langchain-ai/langgraph",
+      "branch": "main",
+      "latest_commit": {
+        "hash": "f6d95abbe367f7b757b879c4c4a5910c91ed50c1",
+        "author": "Mason Daugherty",
+        "email": "mason@langchain.dev",
+        "date": "Fri Feb 6 15:08:08 2026 -0500",
+        "message": "docs(prebuilt): update warning for `create_react_agent` (#6760)"
+      },
+      "branch_count": 3,
+      "branches": [
+        "main",
+        "remotes/origin/HEAD -> origin/main",
+        "remotes/origin/main"
+      ],
+      "tag_count": 0,
+      "tags": []
+    },
+    "dependencies": {
+      "python_packages": [],
+      "nodejs_packages": [],
+      "docker": false,
+      "other_dependencies": []
+    },
+    "structure": {
+      "directories": [
+        ".github",
+        "examples",
+        "libs"
+      ],
+      "file_types": {
+        ".py": 248,
+        "": 37,
+        ".ipynb": 35,
+        ".json": 25,
+        ".yml": 20,
+        ".toml": 16,
+        ".md": 14,
+        ".sample": 14,
+        ".typed": 13,
+        ".lock": 10
+      },
+      "has_agentic_structure": false
+    },
+    "agentic_detection": {
+      "langchain": "usage",
+      "crewai": "usage",
+      "haystack": "usage",
+      "llamaindex": "usage"
+    },
+    "entry_points": [
+      "libs\\langgraph\\langgraph\\pregel\\main.py",
+      "libs\\cli\\langgraph_cli\\cli.py",
+      "libs\\cli\\examples\\graphs\\agent.py",
+      "libs\\cli\\examples\\graphs_reqs_a\\graphs_submod\\agent.py",
+      "libs\\cli\\examples\\graphs_reqs_b\\graphs_submod\\agent.py"
+    ],
+    "config_files": [
+      "libs\\checkpoint-postgres\\pyproject.toml",
+      "libs\\checkpoint-postgres\\tests\\compose-postgres.yml",
+      "libs\\checkpoint-sqlite\\pyproject.toml",
+      "libs\\checkpoint\\pyproject.toml",
+      "libs\\cli\\examples\\.env.example",
+      "libs\\cli\\examples\\graph_prerelease_reqs\\deps\\additional_deps\\pyproject.toml",
+      "libs\\cli\\examples\\graph_prerelease_reqs\\deps\\zuper_deps\\pyproject.toml",
+      "libs\\cli\\examples\\graph_prerelease_reqs\\langgraph.json",
+      "libs\\cli\\examples\\graph_prerelease_reqs\\pyproject.toml",
+      "libs\\cli\\examples\\graph_prerelease_reqs_fail\\langgraph.json"
+    ]
+  },
+  "dataset": {
+    "name": "ldeep",
+    "timestamp": "20260213_013229",
+    "extensions_included": "ALL"
+  }
+}

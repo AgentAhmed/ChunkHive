@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ChunkHive Enhanced Icon</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 40px;
+            background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+            color: white;
+            text-align: center;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h1 {
+            color: #FFD700;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+        }
+        .tagline {
+            color: #87CEEB;
+            font-size: 1.2em;
+            margin-bottom: 40px;
+        }
+        .icon-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 40px;
+        }
+        .icon-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 215, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        .icon-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(255, 215, 0, 0.3);
+        }
+        .icon-title {
+            color: #FFD700;
+            margin-top: 20px;
+            font-size: 1.3em;
+        }
+        .size-badge {
+            display: inline-block;
+            background: rgba(255, 165, 0, 0.2);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            margin-top: 10px;
+        }
+        .glow {
+            filter: drop-shadow(0 0 8px rgba(255, 215, 0, 0.5));
+        }
+        .controls {
+            margin-top: 40px;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 15px;
+            display: inline-block;
+        }
+        button {
+            background: linear-gradient(to right, #FFD700, #FFA500);
+            border: none;
+            padding: 12px 25px;
+            border-radius: 10px;
+            color: #2C2C2C;
+            font-weight: bold;
+            cursor: pointer;
+            margin: 0 10px;
+            transition: all 0.3s ease;
+        }
+        button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+        }
+        .bee-anatomy {
+            color: #87CEEB;
+            font-size: 0.9em;
+            margin-top: 15px;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🐝 CHUNKHIVE ACTOR</h1>
+        <div class="tagline">Modular Data Processing • Hexagonal Architecture • Swarm Intelligence</div>
+        
+        <div class="icon-grid">
+            <!-- Main Enhanced Icon -->
+            <div class="icon-card">
+                <div class="glow">
+                    <svg width="250" height="250" viewBox="0 0 250 250" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Glowing background effect -->
+                        <defs>
+                            <radialGradient id="hiveGlow" cx="50%" cy="50%" r="50%">
+                                <stop offset="0%" stop-color="#FFD700" stop-opacity="0.2"/>
+                                <stop offset="100%" stop-color="#FFD700" stop-opacity="0"/>
+                            </radialGradient>
+                            <linearGradient id="beeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#2C2C2C"/>
+                                <stop offset="50%" stop-color="#1a1a1a"/>
+                                <stop offset="100%" stop-color="#2C2C2C"/>
+                            </linearGradient>
+                            <filter id="glow">
+                                <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+                                <feMerge>
+                                    <feMergeNode in="coloredBlur"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                            </filter>
+                        </defs>
+                        
+                        <!-- Outer glow -->
+                        <circle cx="125" cy="125" r="120" fill="url(#hiveGlow)"/>
+                        
+                        <!-- Hexagonal hive/chunk grid background -->
+                        <g opacity="0.4">
+                            <polygon points="125,40 160,55 160,85 125,100 90,85 90,55" 
+                                    fill="none" stroke="#FFA500" stroke-width="1.5" stroke-dasharray="3,3"/>
+                            <polygon points="125,110 160,125 160,155 125,170 90,155 90,125" 
+                                    fill="none" stroke="#FFA500" stroke-width="1.5" stroke-dasharray="3,3"/>
+                            <polygon points="125,180 160,195 160,225 125,240 90,225 90,195" 
+                                    fill="none" stroke="#FFA500" stroke-width="1.5" stroke-dasharray="3,3"/>
+                        </g>
+                        
+                        <!-- Main hexagonal chunk -->
+                        <polygon points="125,70 165,95 165,155 125,180 85,155 85,95" 
+                                fill="#FFD700" stroke="#D4A017" stroke-width="4" opacity="0.9"/>
+                        
+                        <!-- Bee body with gradient and shine -->
+                        <ellipse cx="125" cy="125" rx="40" ry="30" fill="url(#beeGradient)"/>
+                        <ellipse cx="125" cy="125" rx="35" ry="25" fill="none" stroke="#FFD700" stroke-width="2" opacity="0.5"/>
+                        
+                        <!-- Enhanced bee stripes (modular chunks) -->
+                        <rect x="105" y="95" width="40" height="60" fill="#FFD700" rx="3"/>
+                        <rect x="105" y="100" width="40" height="10" fill="#2C2C2C"/>
+                        <rect x="105" y="115" width="40" height="10" fill="#2C2C2C"/>
+                        <rect x="105" y="130" width="40" height="10" fill="#2C2C2C"/>
+                        <rect x="105" y="145" width="40" height="10" fill="#2C2C2C"/>
+                        
+                        <!-- Chunk segmentation with connector dots -->
+                        <circle cx="125" cy="100" r="3" fill="#2C2C2C"/>
+                        <circle cx="125" cy="115" r="3" fill="#2C2C2C"/>
+                        <circle cx="125" cy="130" r="3" fill="#2C2C2C"/>
+                        <circle cx="125" cy="145" r="3" fill="#2C2C2C"/>
+                        
+                        <!-- Data chunks orbiting around -->
+                        <g class="chunks">
+                            <circle cx="125" cy="55" r="10" fill="#FFA500" opacity="0.8" filter="url(#glow)">
+                                <animate attributeName="r" values="10;12;10" dur="2s" repeatCount="indefinite"/>
+                            </circle>
+                            <circle cx="175" cy="95" r="8" fill="#FF8C00" opacity="0.8" filter="url(#glow)">
+                                <animate attributeName="r" values="8;10;8" dur="2s" repeatCount="indefinite" begin="0.5s"/>
+                            </circle>
+                            <circle cx="175" cy="155" r="8" fill="#FF8C00" opacity="0.8" filter="url(#glow)">
+                                <animate attributeName="r" values="8;10;8" dur="2s" repeatCount="indefinite" begin="1s"/>
+                            </circle>
+                            <circle cx="125" cy="195" r="10" fill="#FFA500" opacity="0.8" filter="url(#glow)">
+                                <animate attributeName="r" values="10;12;10" dur="2s" repeatCount="indefinite" begin="1.5s"/>
+                            </circle>
+                            <circle cx="75" cy="155" r="8" fill="#FF8C00" opacity="0.8" filter="url(#glow)">
+                                <animate attributeName="r" values="8;10;8" dur="2s" repeatCount="indefinite" begin="0.75s"/>
+                            </circle>
+                            <circle cx="75" cy="95" r="8" fill="#FF8C00" opacity="0.8" filter="url(#glow)">
+                                <animate attributeName="r" values="8;10;8" dur="2s" repeatCount="indefinite" begin="1.25s"/>
+                            </circle>
+                        </g>
+                        
+                        <!-- Bee wings (hexagonal chunk style) -->
+                        <path d="M95,100 Q75,80 95,60 Q115,80 95,100" fill="#87CEEB" opacity="0.7"/>
+                        <path d="M155,100 Q175,80 155,60 Q135,80 155,100" fill="#87CEEB" opacity="0.7"/>
+                        
+                        <!-- Enhanced antenna -->
+                        <path d="M125,95 L115,75" stroke="#2C2C2C" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M125,95 L135,75" stroke="#2C2C2C" stroke-width="3" stroke-linecap="round"/>
+                        <circle cx="115" cy="75" r="3" fill="#FFD700"/>
+                        <circle cx="135" cy="75" r="3" fill="#FFD700"/>
+                        
+                        <!-- Enhanced stinger (data output arrow) -->
+                        <polygon points="125,155 118,170 132,170" fill="#2C2C2C"/>
+                        <path d="M125,155 L125,165" stroke="#FF4500" stroke-width="3" stroke-linecap="round"/>
+                        
+                        <!-- Bee eyes -->
+                        <circle cx="115" cy="120" r="4" fill="#87CEEB"/>
+                        <circle cx="135" cy="120" r="4" fill="#87CEEB"/>
+                        <circle cx="115" cy="120" r="1" fill="white"/>
+                        <circle cx="135" cy="120" r="1" fill="white"/>
+                        
+                        <!-- Data flow lines -->
+                        <path d="M125,55 L125,70" stroke="#FFA500" stroke-width="2" stroke-dasharray="4,4" opacity="0.6"/>
+                        <path d="M175,95 L165,95" stroke="#FF8C00" stroke-width="2" stroke-dasharray="4,4" opacity="0.6"/>
+                        <path d="M175,155 L165,155" stroke="#FF8C00" stroke-width="2" stroke-dasharray="4,4" opacity="0.6"/>
+                    </svg>
+                </div>
+                <div class="icon-title">Enhanced ChunkHive Actor</div>
+                <div class="size-badge">250×250 • Animated</div>
+                <div class="bee-anatomy">
+                    ✓ Modular Bee ✓ Data Chunks ✓ Hexagonal Hive<br>
+                    ✓ Animated Orbit ✓ Glowing Effects
+                </div>
+            </div>
+            
+            <!-- Compact App Icon -->
+            <div class="icon-card">
+                <svg width="150" height="150" viewBox="0 0 150 150" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Simple version for apps -->
+                    <polygon points="75,30 110,50 110,100 75,120 40,100 40,50" 
+                            fill="#FFD700" stroke="#D4A017" stroke-width="3"/>
+                    <circle cx="75" cy="75" r="25" fill="#2C2C2C"/>
+                    <rect x="60" y="60" width="30" height="30" fill="#FFD700" rx="3"/>
+                    <rect x="60" y="65" width="30" height="6" fill="#2C2C2C"/>
+                    <rect x="60" y="75" width="30" height="6" fill="#2C2C2C"/>
+                    <rect x="60" y="85" width="30" height="6" fill="#2C2C2C"/>
+                    <line x1="75" y1="60" x2="75" y2="90" stroke="#2C2C2C" stroke-width="2"/>
+                    <circle cx="75" cy="50" r="5" fill="#FFA500"/>
+                    <circle cx="100" cy="65" r="4" fill="#FFA500"/>
+                    <circle cx="100" cy="85" r="4" fill="#FFA500"/>
+                    <circle cx="75" cy="105" r="5" fill="#FFA500"/>
+                    <circle cx="50" cy="85" r="4" fill="#FFA500"/>
+                    <circle cx="50" cy="65" r="4" fill="#FFA500"/>
+                </svg>
+                <div class="icon-title">Compact App Icon</div>
+                <div class="size-badge">150×150 • Simplified</div>
+            </div>
+            
+            <!-- Minimalist Favicon -->
+            <div class="icon-card">
+                <svg width="100" height="100" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                    <polygon points="8,1 13,4 13,12 8,15 3,12 3,4" fill="#FFD700"/>
+                    <rect x="5" y="5" width="6" height="6" fill="#222"/>
+                    <line x1="8" y1="5" x2="8" y2="11" stroke="#222" stroke-width="1"/>
+                    <circle cx="8" cy="3" r="1" fill="#FFA500"/>
+                    <circle cx="12" cy="5" r="0.8" fill="#FFA500"/>
+                    <circle cx="12" cy="11" r="0.8" fill="#FFA500"/>
+                    <circle cx="8" cy="13" r="1" fill="#FFA500"/>
+                    <circle cx="4" cy="11" r="0.8" fill="#FFA500"/>
+                    <circle cx="4" cy="5" r="0.8" fill="#FFA500"/>
+                </svg>
+                <div class="icon-title">Favicon Version</div>
+                <div class="size-badge">16×16 • Minimal</div>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <button onclick="saveAsSVG()">💾 Save SVG</button>
+            <button onclick="copyCode()">📋 Copy SVG Code</button>
+            <button onclick="toggleAnimation()">⏯️ Toggle Animation</button>
+        </div>
+        
+        <div style="margin-top: 40px; color: #87CEEB; font-size: 0.9em;">
+            <strong>Design Features:</strong><br>
+            • Animated data chunks with pulsing glow<br>
+            • Hexagonal hive structure representing modular chunks<br>
+            • Bee with detailed anatomy (eyes, antenna, segmented body)<br>
+            • Data flow visualization with connecting lines<br>
+            • Gradient effects and shadows for depth<br>
+            • Multiple sizes for different use cases
+        </div>
+    </div>
+    
+    <script>
+        function saveAsSVG() {
+            const svg = document.querySelector('.glow svg');
+            const serializer = new XMLSerializer();
+            const source = serializer.serializeToString(svg);
+            const blob = new Blob([source], { type: 'image/svg+xml' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'chunkhive-actor-enhanced.svg';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+            alert('SVG saved as "chunkhive-actor-enhanced.svg"');
+        }
+        
+        function copyCode() {
+            const svg = document.querySelector('.glow svg');
+            const serializer = new XMLSerializer();
+            const source = serializer.serializeToString(svg);
+            navigator.clipboard.writeText(source).then(() => {
+                alert('SVG code copied to clipboard!');
+            });
+        }
+        
+        let animationEnabled = true;
+        function toggleAnimation() {
+            const chunks = document.querySelectorAll('.chunks circle');
+            chunks.forEach(chunk => {
+                if (animationEnabled) {
+                    chunk.removeAttribute('r');
+                } else {
+                    chunk.setAttribute('r', chunk.getAttribute('r') || '8');
+                }
+            });
+            animationEnabled = !animationEnabled;
+        }
+    </script>
+</body>
+</html>

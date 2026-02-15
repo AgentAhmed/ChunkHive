@@ -1,0 +1,56 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "chunk_id": { "type": "string" },
+      "file_path": { "type": "string" },
+      "chunk_type": { "type": "string" },
+      "language": { "type": "string" },
+      "code": { "type": "string" },
+
+      "span.start_line": { "type": "integer" },
+      "span.end_line": { "type": "integer" },
+
+      "ast.name": { "type": ["string", "null"] },
+      "ast.symbol_type": { "type": ["string", "null"] },
+
+      "hierarchy.depth": { "type": ["integer", "null"] }
+    },
+    "required": ["chunk_id", "file_path", "chunk_type"]
+  },
+  "views": {
+    "overview": {
+      "title": "Code Chunks",
+      "transformation": {
+        "flatten": ["span", "ast", "hierarchy"],
+        "fields": [
+          "chunk_id",
+          "file_path",
+          "chunk_type",
+          "language",
+          "ast.name",
+          "ast.symbol_type",
+          "span.start_line",
+          "span.end_line",
+          "hierarchy.depth"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "chunk_id": { "label": "Chunk ID", "format": "text" },
+          "file_path": { "label": "File", "format": "text" },
+          "chunk_type": { "label": "Type", "format": "text" },
+          "language": { "label": "Lang", "format": "text" },
+          "ast.name": { "label": "Symbol", "format": "text" },
+          "ast.symbol_type": { "label": "Symbol Type", "format": "text" },
+          "span.start_line": { "label": "Start", "format": "number" },
+          "span.end_line": { "label": "End", "format": "number" },
+          "hierarchy.depth": { "label": "Depth", "format": "number" }
+        }
+      }
+    }
+  }
+}

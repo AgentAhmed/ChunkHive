@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "chunkhive",
+  "title": "ChunkHive – Advanced Code Chunker",
+  "version": "0.1.0",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "output": "./output_schema.json"
+}

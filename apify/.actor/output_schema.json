@@ -1,0 +1,14 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "ChunkHive Outputs",
+  "description": "Links to datasets produced by ChunkHive.",
+  "type": "object",
+  "properties": {
+    "chunks": {
+      "type": "string",
+      "title": "Code Chunks",
+      "description": "Structured code chunks with AST and hierarchy metadata",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

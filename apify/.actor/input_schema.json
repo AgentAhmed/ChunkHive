@@ -1,0 +1,63 @@
+{
+  "title": "ChunkHive - Advanced Code Chunker",
+  "type": "object",
+  "schemaVersion": 1,
+  "description": "AST-first semantic code chunking for repositories, pasted code, or local files. Outputs optimized for RAG, vector DBs, and agent memory.",
+
+  "properties": {
+   
+    "input_mode": {
+      "title": "Input Mode",
+      "type": "string",
+      "description": "Select how you want to provide code.",
+      "enum": ["repo", "paste"],
+      "default": "repo",
+      "editor": "select"
+    },
+
+    
+    "repo_url": {
+      "title": "Git Repository URL",
+      "type": "string",
+      "description": "Public Git repository URL (used only when input_mode = 'repo').",
+      "editor": "textfield",
+      "prefill": "https://github.com/crewAIInc/crewAI"
+    },
+
+   
+    "code_text": {
+      "title": "Paste Code (Single File)",
+      "type": "string",
+      "description": "Paste the contents of a single source file (used only when input_mode = 'paste').",
+      "editor": "textarea",
+      "prefill": "def hello_world():\n    print('Hello, World!')"
+    },
+
+   
+    "extensions": {
+      "title": "File Extensions (Repo mode)",
+      "type": "string",
+      "description": "Comma-separated file extensions to include when processing repositories.",
+      "default": ".py,.js,.ts,.md,.json,.yaml,.toml",
+      "editor": "textfield"
+    },
+
+    "max_files": {
+      "title": "Maximum Files (Repo mode)",
+      "type": "integer",
+      "description": "Maximum number of files to process from the repository.",
+      "minimum": 1,
+      "maximum": 20000,
+      "default": 1000,
+      "editor": "number"
+    },
+
+    "output_name": {
+      "title": "Output Base Name",
+      "type": "string",
+      "description": "Base name used for output artifacts.",
+      "default": "chunkhive_chunks",
+      "editor": "textfield"
+    }
+  }
+}
