@@ -68,7 +68,7 @@ class RepoChunker:
             else:
                 # Fallback to hybrid chunking
                 # Fallback to basic text chunking instead of hybrid
-             return self._chunk_text_file(file_path, repo_metadata)
+                return self._chunk_text_file(file_path, repo_metadata)
             
             # Add repository metadata
             if repo_metadata:
