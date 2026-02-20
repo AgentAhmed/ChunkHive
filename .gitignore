@@ -144,6 +144,7 @@ ENV/
 env.bak/
 venv.bak/
 codeatlas/
+agentcode/
 
 # Spyder project settings
 .spyderproject

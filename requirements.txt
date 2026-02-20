@@ -1,12 +1,21 @@
 # Core dependencies for chunking part
 numpy
-tree-sitter==0.25.2        # Core parsing engine
-tree-sitter-python==0.25.0 # Python language grammar
-toml==0.10.2               # pyproject.toml parsing
-typer==0.21.1              # CLI framework
-rich==14.2.0               # Terminal formatting
-PyYAML==6.0.3              # YAML config parsing
-tqdm==4.66.1
-pydantic==2.6.1
+tree-sitter>=0.25.2        # Core parsing engine
+tree-sitter-python>=0.25.0 # Python language grammar
+toml>=0.10.2               # pyproject.toml parsing
+typer>=0.21.1              # CLI framework
+rich>=14.2.0               # Terminal formatting
+PyYAML>=6.0.3              # YAML config parsing
+tqdm>=4.66.1
+pydantic>=2.6.1
 
+# 🆕 NEW: Semantic embedding support (v0.3.0+)
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.4
+numpy>=1.24.0
+fastapi 
+uvicorn 
+anthropic
 
+# Optional: Vector database
+chromadb>=0.4.18

@@ -1,11 +1,11 @@
 
 """
-chunkhive: Semantic, hierarchical code chunking for AI systems
+chunkhive: Hierarchical, semantic code chunking with embeddings for AI systems
 
 Public API for the chunkhive package.
 """
 
-__version__ = "0.1.8"
+__version__ = "0.3.1"
 
 # Import Path at module level
 from pathlib import Path
@@ -188,16 +188,22 @@ def _chunk_text_file(file_path: Path) -> list:
         return chunk_text(content, str(file_path))
     except Exception:
         return []
-
-
+    
 def _fallback_to_text_chunking(file_path: Path) -> list:
     """Fallback when language-specific chunker is not available."""
+    import hashlib
+    
     try:
         content = file_path.read_text(encoding='utf-8', errors='ignore')
+        
         if _looks_like_code(content):
-            # Create a simple code chunk
+            # Deterministic chunk ID based on file path
+            file_hash = hashlib.sha1(
+                str(file_path).encode("utf-8")
+            ).hexdigest()[:12]  # short but stable
+            
             chunk = CodeChunk(
-                chunk_id=f"code_{hash(str(file_path)) % 10000:04d}",
+                chunk_id=f"code_{file_hash}",
                 file_path=str(file_path),
                 language=file_path.suffix[1:] if file_path.suffix else "text",
                 chunk_type="code",
@@ -214,10 +220,42 @@ def _fallback_to_text_chunking(file_path: Path) -> list:
                 hierarchy=ChunkHierarchy(is_primary=True)
             )
             return [chunk]
+        
         else:
             return _chunk_text_file(file_path)
+    
     except Exception:
         return []
+
+
+# def _fallback_to_text_chunking(file_path: Path) -> list:
+#     """Fallback when language-specific chunker is not available."""
+#     try:
+#         content = file_path.read_text(encoding='utf-8', errors='ignore')
+#         if _looks_like_code(content):
+#             # Create a simple code chunk
+#             chunk = CodeChunk(
+#                 chunk_id=f"code_{hash(str(file_path)) % 10000:04d}",
+#                 file_path=str(file_path),
+#                 language=file_path.suffix[1:] if file_path.suffix else "text",
+#                 chunk_type="code",
+#                 code=content,
+#                 ast=ChunkAST(
+#                     symbol_type="code",
+#                     name=file_path.name,
+#                     parent=None
+#                 ),
+#                 span=ChunkSpan(
+#                     start_line=1,
+#                     end_line=len(content.split('\n'))
+#                 ),
+#                 hierarchy=ChunkHierarchy(is_primary=True)
+#             )
+#             return [chunk]
+#         else:
+#             return _chunk_text_file(file_path)
+#     except Exception:
+#         return []
 
 
 def _should_skip_file(file_path: Path) -> bool:

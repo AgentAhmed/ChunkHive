@@ -7,12 +7,25 @@ from pathlib import Path
 import sys
 import json
 from datetime import datetime
+from chunkhive.search_cli import search_app
+
+try:
+    from .embeddings_cli import embed_app
+    EMBEDDINGS_AVAILABLE = True
+except ImportError:
+    EMBEDDINGS_AVAILABLE = False
+    embed_app = None
 
 app = typer.Typer(
     name="chunkhive",
     help="Hierarchical, semantic code chunking for AI systems",
     no_args_is_help=True,
 )
+
+if EMBEDDINGS_AVAILABLE and embed_app:
+    app.add_typer(embed_app, name="embed")
+
+app.add_typer(search_app, name="search")
 
 # ---------------------------------------------------------------------
 # SIMPLE BANNER
@@ -100,7 +113,7 @@ def version():
         from . import __version__
         print(f"chunkhive v{__version__}")
     except:
-        print("chunkhive v0.1.8")
+        print("chunkhive v0.3.1")
 
 @app.command()
 def info():

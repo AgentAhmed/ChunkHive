@@ -1,13 +1,13 @@
 [project]
 name = "chunkhive"
-version = "0.1.8"
-description = "Hierarchical, semantic code chunking for AI systems"
+version = "0.3.1"
+description = "Hierarchical, semantic code chunking with embeddings for AI systems"
 readme = "README.md"
 license = "Apache-2.0"
 authors = [
     {name = "ChunkHive", email = "contact@chunkhive.ai"}
 ]
-requires-python = ">=3.11"
+requires-python = ">=3.10.19"
 
 classifiers = [
     "Development Status :: 4 - Beta",
@@ -27,6 +27,9 @@ dependencies = [
     "typer>=0.21.1",
     "rich>=14.2.0",
     "PyYAML>=6.0.3",
+    "sentence-transformers>=2.2.0",
+    "faiss-cpu>=1.7.4",
+    "numpy>=1.24.0",
 ]
 
 [project.optional-dependencies]

@@ -1,6 +1,6 @@
 # ChunkHive
 
-**Semantic, hierarchical code chunking for AI systems**
+**Hierarchical, semantic code chunking with embeddings for AI systems.**
 
 ChunkHive is a production-grade code chunking engine designed for modern AI workflows such as
 code embeddings, retrieval-augmented generation (RAG), agentic systems, and dataset synthesis.
@@ -43,6 +43,43 @@ chunkhive provides:
 - Robust handling of edge cases (empty files, `__init__.py`)
 - Supports documentation + code chunking flows
 
+## ✨ New Features
+
+- 🌳 **Hierarchical Chunking** - Preserves code structure
+- 🧠 **Semantic Embeddings** - Turn code into vectors (NEW in v0.3.1!)
+- 🔍 **Vector Search** - Find code by meaning, not just names
+- 🤖 **4 Pre-trained Models** - CodeBERT, UniXcoder, and more
+- ⚡ **Fast & Scalable** - Process large codebases efficiently
+
+### Semantic Search (NEW!)
+```bash
+# Generate embeddings
+chunkhive embed generate chunks.jsonl -o chunks_embedded.jsonl
+
+# Generate with model choice
+chunkhive embed generate chunks.jsonl --model unixcoder -o embedded_unixcoder.jsonl
+
+# Create index
+chunkhive embed index data\embeddings\chunks_embedded -o chunks_embedded.jsonl
+
+# search query :
+chunkhive embed search-index "your query" --index data\embeddings\crewai_index -k 2
+
+# List available models
+chunkhive embed models
+
+# Search semantically ( for debugging,testing etc)
+chunkhive embed search "authentication function" --chunks chunks_embedded.jsonl
+
+```
+
+## What's New in v0.3.1
+
+🎉 **Semantic Embeddings!**
+- Generate vector embeddings for code chunks
+- 4 pre-trained models (CodeBERT, UniXcoder, CodeSage, MiniLM)
+- Fast similarity search with FAISS
+- Natural language code search
 ---
 
 ## 🔄 Multi-Language Support
