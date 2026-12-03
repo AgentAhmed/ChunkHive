@@ -1,5 +1,10 @@
 # ChunkHive
 
+[![PyPI version](https://img.shields.io/pypi/v/chunkhive.svg)](https://pypi.org/project/chunkhive/)
+[![Python](https://img.shields.io/pypi/pyversions/chunkhive.svg)](https://pypi.org/project/chunkhive/)
+[![Downloads](https://static.pepy.tech/badge/chunkhive/month)](https://pepy.tech/project/chunkhive)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
 **Hierarchical, semantic code chunking with embeddings for AI systems.**
 
 ChunkHive is a production-grade code chunking engine designed for modern AI workflows such as
@@ -93,10 +98,11 @@ Configuration Files: JSON, YAML, TOML, INI, Dockerfiles
 
 Text Files: README, LICENSE, requirements.txt, scripts
 
-### 🔄 Coming Soon:
-JavaScript/TypeScript 
+### 🧪 Experimental:
+JavaScript (single-file chunking via `chunk_file()`; functions, classes and methods only. Arrow functions and repo-level chunking are not supported yet)
 
-C++/Java/Go
+### 🔄 Coming Soon:
+TypeScript, Java, C++, Go, C#
 
 ## 🗂 Supported Chunk Types
 
@@ -132,6 +138,8 @@ Permission Handling: Intelligent output path resolution
 
 
 ## 📦 Installation
+
+ChunkHive is published on PyPI as [`chunkhive`](https://pypi.org/project/chunkhive/) (latest: **v0.3.1**, requires **Python ≥ 3.10**).
 
 pip install chunkhive
 
