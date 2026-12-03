@@ -168,46 +168,67 @@ chunkhive version
 ## Quick Start
 
 ### Basic usage (creates in current directory)
+
+```bash
 chunkhive chunk local ./my_project
+```
 
 ### With output directory
+
+```bash
 chunkhive chunk local ./my_project -o ./output
+```
 
 ### With custom name and statistics
-chunkhive chunk local ./my_project --name my_dataset --stats 
 
-chunkhive chunk repo https://github.com/user/repo --name my_dataset --stats  
+```bash
+chunkhive chunk local ./my_project --name my_dataset --stats
+chunkhive chunk repo https://github.com/user/repo --name my_dataset --stats
+```
 
 ### Clone and chunk any GitHub repository
+
+```bash
 chunkhive chunk repo https://github.com/user/repo
+```
 
 ### With filtering and limits
+
+```bash
 chunkhive chunk repo https://github.com/langchain-ai/langchain \
   --extensions .py,.md \
   --max-files 100 \
-  --name langchain_chunks 
+  --name langchain_chunks
+```
 
 ### Single File Processing
-chunkhive chunk file example.py
 
+```bash
+chunkhive chunk file example.py
 chunkhive chunk file example.py -o ./chunks.jsonl --stats
+```
 
 ## Repository Analysis
 
 ### Analyze repository metadata
-chunkhive analyze https://github.com/crewAIInc/crewAI
 
+```bash
+chunkhive analyze https://github.com/crewAIInc/crewAI
 chunkhive analyze ./local/repo --output analysis.json
+```
 
 ### Show Examples
 
+```bash
 chunkhive examples
+```
 
 ### Check Version & Info
 
+```bash
 chunkhive version    # Show current version
-
 chunkhive info       # Show system information
+```
 
 
 ## 📦 Output Schema (Simplified)
