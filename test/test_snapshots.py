@@ -142,10 +142,11 @@ def test_repo_chunker_snapshot(rel, in_fixture_root):
 def test_chunk_repository_snapshot(in_fixture_root):
     """Public API: chunkhive.chunk_repository() over the whole fixture repo."""
     chunks = chunkhive.chunk_repository(".")
-    data = normalise(chunks)
-    # Directory iteration order is filesystem-dependent; pin content, not order.
-    data.sort(key=lambda d: json.dumps(d, sort_keys=True, default=str))
-    assert_snapshot("chunk_repository", data)
+    # Directory iteration order is filesystem-dependent (it differs between
+    # Windows and Linux). Order files by path *before* assigning ID
+    # placeholders; the stable sort keeps each file's own chunk order.
+    chunks = sorted(chunks, key=lambda c: _fix_path(str(_to_dict(c).get("file_path", ""))))
+    assert_snapshot("chunk_repository", normalise(chunks))
 
 
 def test_javascript_chunk_file_snapshot(in_fixture_root):
