@@ -141,7 +141,29 @@ Permission Handling: Intelligent output path resolution
 
 ChunkHive is published on PyPI as [`chunkhive`](https://pypi.org/project/chunkhive/) (latest: **v0.3.1**, requires **Python ≥ 3.10**).
 
+```bash
 pip install chunkhive
+```
+
+Optional: experimental JavaScript support (single-file chunking):
+
+```bash
+pip install "chunkhive[javascript]"
+```
+
+Pin a specific version:
+
+```bash
+pip install chunkhive==0.3.1
+```
+
+Verify the install:
+
+```bash
+chunkhive version
+```
+
+> Note: the base install includes `sentence-transformers` and `faiss-cpu` (used by `chunkhive embed ...`), so the first install downloads PyTorch.
 
 ## Quick Start
 
