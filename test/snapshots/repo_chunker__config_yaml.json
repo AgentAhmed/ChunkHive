@@ -1,0 +1,42 @@
+[
+  {
+    "ai_analysis": null,
+    "ast": {
+      "decorators": [],
+      "docstring": null,
+      "imports": [],
+      "name": "config.yaml",
+      "node_type": null,
+      "parameters": [],
+      "parent": null,
+      "return_type": null,
+      "symbol_type": "configuration"
+    },
+    "chunk_id": "<id:0>",
+    "chunk_type": "configuration",
+    "code": "warehouse:\n  name: main\n  capacity: 100\nlogging:\n  level: INFO\n  handlers:\n    - console\n    - file\n",
+    "embedding": null,
+    "embedding_model": null,
+    "file_path": "config.yaml",
+    "hierarchy": {
+      "children_ids": [],
+      "depth": 0,
+      "is_extracted": false,
+      "is_primary": true,
+      "lineage": [],
+      "parent_id": null,
+      "sibling_index": 0
+    },
+    "language": "yaml",
+    "metadata": {
+      "file_type": "yaml_configuration"
+    },
+    "span": {
+      "char_count": 100,
+      "end_byte": null,
+      "end_line": 9,
+      "start_byte": null,
+      "start_line": 1
+    }
+  }
+]

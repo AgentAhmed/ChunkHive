@@ -1,0 +1,19 @@
+[
+  {
+    "chunk_id": "<id:0>",
+    "chunk_index": 0,
+    "chunk_type": "text",
+    "content": "{\n  \"version\": 1,\n  \"features\": {\"restock\": true, \"reports\": false},\n  \"regions\": [\"eu\", \"us\"]\n}",
+    "language": "markdown",
+    "metadata": {
+      "heading": null,
+      "heading_level": null,
+      "heading_path": null,
+      "line_end": 5,
+      "line_start": 1
+    },
+    "source": "documentation",
+    "source_name": "settings.json",
+    "source_url": null
+  }
+]

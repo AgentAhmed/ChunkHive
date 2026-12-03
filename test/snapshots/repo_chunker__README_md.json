@@ -1,0 +1,231 @@
+[
+  {
+    "ai_analysis": null,
+    "ast": {
+      "decorators": [],
+      "docstring": null,
+      "imports": [],
+      "name": "README.md",
+      "node_type": null,
+      "parameters": [],
+      "parent": null,
+      "return_type": null,
+      "symbol_type": "documentation"
+    },
+    "chunk_id": "<id:0>",
+    "chunk_type": "documentation",
+    "code": "# Inventory Fixture\n\nA tiny repository used to pin ChunkHive's chunking output.",
+    "embedding": null,
+    "embedding_model": null,
+    "file_path": "README.md",
+    "hierarchy": {
+      "children_ids": [],
+      "depth": 0,
+      "is_extracted": false,
+      "is_primary": true,
+      "lineage": [],
+      "parent_id": null,
+      "sibling_index": 0
+    },
+    "language": "markdown",
+    "metadata": {
+      "doc_chunk_type": "text",
+      "heading": null,
+      "heading_level": null,
+      "heading_path": null,
+      "line_end": 4,
+      "line_start": 1
+    },
+    "span": {
+      "char_count": null,
+      "end_byte": null,
+      "end_line": 4,
+      "start_byte": null,
+      "start_line": 1
+    }
+  },
+  {
+    "ai_analysis": null,
+    "ast": {
+      "decorators": [],
+      "docstring": null,
+      "imports": [],
+      "name": "README.md",
+      "node_type": null,
+      "parameters": [],
+      "parent": null,
+      "return_type": null,
+      "symbol_type": "documentation"
+    },
+    "chunk_id": "<id:1>",
+    "chunk_type": "documentation",
+    "code": "pip install inventory",
+    "embedding": null,
+    "embedding_model": null,
+    "file_path": "README.md",
+    "hierarchy": {
+      "children_ids": [],
+      "depth": 0,
+      "is_extracted": false,
+      "is_primary": true,
+      "lineage": [],
+      "parent_id": null,
+      "sibling_index": 0
+    },
+    "language": "bash",
+    "metadata": {
+      "doc_chunk_type": "code",
+      "fenced_block": true,
+      "heading": "Installation",
+      "heading_level": 2,
+      "heading_path": "Installation",
+      "line_end": 8,
+      "line_start": 8,
+      "looks_executable": false
+    },
+    "span": {
+      "char_count": null,
+      "end_byte": null,
+      "end_line": 8,
+      "start_byte": null,
+      "start_line": 8
+    }
+  },
+  {
+    "ai_analysis": null,
+    "ast": {
+      "decorators": [],
+      "docstring": null,
+      "imports": [],
+      "name": "README.md",
+      "node_type": null,
+      "parameters": [],
+      "parent": null,
+      "return_type": null,
+      "symbol_type": "documentation"
+    },
+    "chunk_id": "<id:2>",
+    "chunk_type": "documentation",
+    "code": "Create a warehouse and add items:",
+    "embedding": null,
+    "embedding_model": null,
+    "file_path": "README.md",
+    "hierarchy": {
+      "children_ids": [],
+      "depth": 0,
+      "is_extracted": false,
+      "is_primary": true,
+      "lineage": [],
+      "parent_id": null,
+      "sibling_index": 0
+    },
+    "language": "markdown",
+    "metadata": {
+      "doc_chunk_type": "text",
+      "heading": "Usage",
+      "heading_level": 2,
+      "heading_path": "Usage",
+      "line_end": 14,
+      "line_start": 12
+    },
+    "span": {
+      "char_count": null,
+      "end_byte": null,
+      "end_line": 14,
+      "start_byte": null,
+      "start_line": 12
+    }
+  },
+  {
+    "ai_analysis": null,
+    "ast": {
+      "decorators": [],
+      "docstring": null,
+      "imports": [],
+      "name": "README.md",
+      "node_type": null,
+      "parameters": [],
+      "parent": null,
+      "return_type": null,
+      "symbol_type": "documentation"
+    },
+    "chunk_id": "<id:3>",
+    "chunk_type": "documentation",
+    "code": "from inventory import Item, Warehouse\n\nw = Warehouse(\"main\")\nw.add(Item(sku=\"A1\", name=\"Widget\", quantity=3))",
+    "embedding": null,
+    "embedding_model": null,
+    "file_path": "README.md",
+    "hierarchy": {
+      "children_ids": [],
+      "depth": 0,
+      "is_extracted": false,
+      "is_primary": true,
+      "lineage": [],
+      "parent_id": null,
+      "sibling_index": 0
+    },
+    "language": "python",
+    "metadata": {
+      "doc_chunk_type": "code",
+      "fenced_block": true,
+      "heading": "Usage",
+      "heading_level": 2,
+      "heading_path": "Usage",
+      "line_end": 19,
+      "line_start": 16,
+      "looks_executable": true
+    },
+    "span": {
+      "char_count": null,
+      "end_byte": null,
+      "end_line": 19,
+      "start_byte": null,
+      "start_line": 16
+    }
+  },
+  {
+    "ai_analysis": null,
+    "ast": {
+      "decorators": [],
+      "docstring": null,
+      "imports": [],
+      "name": "README.md",
+      "node_type": null,
+      "parameters": [],
+      "parent": null,
+      "return_type": null,
+      "symbol_type": "documentation"
+    },
+    "chunk_id": "<id:4>",
+    "chunk_type": "documentation",
+    "code": "- Capacity defaults to 100 units.\n- SKUs are case-insensitive.",
+    "embedding": null,
+    "embedding_model": null,
+    "file_path": "README.md",
+    "hierarchy": {
+      "children_ids": [],
+      "depth": 0,
+      "is_extracted": false,
+      "is_primary": true,
+      "lineage": [],
+      "parent_id": null,
+      "sibling_index": 0
+    },
+    "language": "markdown",
+    "metadata": {
+      "doc_chunk_type": "text",
+      "heading": "Notes",
+      "heading_level": 3,
+      "heading_path": "Usage > Notes",
+      "line_end": 25,
+      "line_start": 23
+    },
+    "span": {
+      "char_count": null,
+      "end_byte": null,
+      "end_line": 25,
+      "start_byte": null,
+      "start_line": 23
+    }
+  }
+]

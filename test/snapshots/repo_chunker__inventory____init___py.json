@@ -1,0 +1,42 @@
+[
+  {
+    "ai_analysis": null,
+    "ast": {
+      "decorators": [],
+      "docstring": "Inventory package used as a ChunkHive snapshot fixture.",
+      "imports": [
+        "from .models import Item, Warehouse"
+      ],
+      "name": "__init__",
+      "node_type": null,
+      "parameters": [],
+      "parent": null,
+      "return_type": null,
+      "symbol_type": "module"
+    },
+    "chunk_id": "<id:0>",
+    "chunk_type": "module",
+    "code": "\"\"\"Inventory package used as a ChunkHive snapshot fixture.\"\"\"\n\nfrom .models import Item, Warehouse\n\n__all__ = [\"Item\", \"Warehouse\"]\n",
+    "embedding": null,
+    "embedding_model": null,
+    "file_path": "inventory/__init__.py",
+    "hierarchy": {
+      "children_ids": [],
+      "depth": 0,
+      "is_extracted": false,
+      "is_primary": true,
+      "lineage": [],
+      "parent_id": null,
+      "sibling_index": 0
+    },
+    "language": "python",
+    "metadata": {},
+    "span": {
+      "char_count": null,
+      "end_byte": 132,
+      "end_line": 6,
+      "start_byte": 0,
+      "start_line": 1
+    }
+  }
+]

@@ -1,0 +1,171 @@
+[
+  {
+    "ai_analysis": null,
+    "ast": {
+      "decorators": [],
+      "docstring": "Async service layer with a decorator and nested helper.",
+      "imports": [
+        "import asyncio",
+        "import functools",
+        "from typing import Callable",
+        "from .models import Item, Warehouse"
+      ],
+      "name": "service",
+      "node_type": null,
+      "parameters": [],
+      "parent": null,
+      "return_type": null,
+      "symbol_type": "module"
+    },
+    "chunk_id": "<id:0>",
+    "chunk_type": "module",
+    "code": "\"\"\"Async service layer with a decorator and nested helper.\"\"\"\n\nimport asyncio\nimport functools\nfrom typing import Callable\n\nfrom .models import Item, Warehouse\n\n\ndef logged(func: Callable) -> Callable:\n    \"\"\"Decorator that records calls.\"\"\"\n\n    @functools.wraps(func)\n    def wrapper(*args, **kwargs):\n        wrapper.calls += 1\n        return func(*args, **kwargs)\n\n    wrapper.calls = 0\n    return wrapper\n\n\n@logged\ndef restock(warehouse: Warehouse, sku: str, amount: int) -> Item:\n    \"\"\"Restock an item by SKU.\"\"\"\n    item = warehouse.find(sku) or Item(sku=sku, name=sku.title())\n    item.quantity += amount\n    warehouse.add(Item(sku=sku, name=item.name, quantity=0))\n    return item\n\n\nasync def fetch_remote_stock(sku: str, delay: float = 0.0) -> int:\n    \"\"\"Pretend to fetch stock from a remote system.\"\"\"\n\n    def _parse(payload: str) -> int:\n        return int(payload)\n\n    await asyncio.sleep(delay)\n    return _parse(\"42\")\n",
+    "embedding": null,
+    "embedding_model": null,
+    "file_path": "inventory/service.py",
+    "hierarchy": {
+      "children_ids": [
+        "<id:1>",
+        "<id:2>",
+        "<id:3>"
+      ],
+      "depth": 0,
+      "is_extracted": false,
+      "is_primary": true,
+      "lineage": [],
+      "parent_id": null,
+      "sibling_index": 0
+    },
+    "language": "python",
+    "metadata": {},
+    "span": {
+      "char_count": null,
+      "end_byte": 937,
+      "end_line": 39,
+      "start_byte": 0,
+      "start_line": 1
+    }
+  },
+  {
+    "ai_analysis": null,
+    "ast": {
+      "decorators": [],
+      "docstring": "Decorator that records calls.",
+      "imports": [],
+      "name": "logged",
+      "node_type": null,
+      "parameters": [],
+      "parent": "module",
+      "return_type": null,
+      "symbol_type": "function"
+    },
+    "chunk_id": "<id:1>",
+    "chunk_type": "function",
+    "code": "def logged(func: Callable) -> Callable:\n    \"\"\"Decorator that records calls.\"\"\"\n\n    @functools.wraps(func)\n    def wrapper(*args, **kwargs):\n        wrapper.calls += 1\n        return func(*args, **kwargs)\n\n    wrapper.calls = 0\n    return wrapper",
+    "embedding": null,
+    "embedding_model": null,
+    "file_path": "inventory/service.py",
+    "hierarchy": {
+      "children_ids": [],
+      "depth": 1,
+      "is_extracted": false,
+      "is_primary": true,
+      "lineage": [
+        "<id:0>"
+      ],
+      "parent_id": "<id:0>",
+      "sibling_index": 0
+    },
+    "language": "python",
+    "metadata": {},
+    "span": {
+      "char_count": null,
+      "end_byte": 409,
+      "end_line": 19,
+      "start_byte": 162,
+      "start_line": 10
+    }
+  },
+  {
+    "ai_analysis": null,
+    "ast": {
+      "decorators": [
+        "logged"
+      ],
+      "docstring": "Restock an item by SKU.",
+      "imports": [],
+      "name": "restock",
+      "node_type": null,
+      "parameters": [],
+      "parent": "module",
+      "return_type": null,
+      "symbol_type": "function"
+    },
+    "chunk_id": "<id:2>",
+    "chunk_type": "function",
+    "code": "def restock(warehouse: Warehouse, sku: str, amount: int) -> Item:\n    \"\"\"Restock an item by SKU.\"\"\"\n    item = warehouse.find(sku) or Item(sku=sku, name=sku.title())\n    item.quantity += amount\n    warehouse.add(Item(sku=sku, name=item.name, quantity=0))\n    return item",
+    "embedding": null,
+    "embedding_model": null,
+    "file_path": "inventory/service.py",
+    "hierarchy": {
+      "children_ids": [],
+      "depth": 1,
+      "is_extracted": false,
+      "is_primary": true,
+      "lineage": [
+        "<id:0>"
+      ],
+      "parent_id": "<id:0>",
+      "sibling_index": 1
+    },
+    "language": "python",
+    "metadata": {},
+    "span": {
+      "char_count": null,
+      "end_byte": 690,
+      "end_line": 28,
+      "start_byte": 420,
+      "start_line": 23
+    }
+  },
+  {
+    "ai_analysis": null,
+    "ast": {
+      "decorators": [],
+      "docstring": "Pretend to fetch stock from a remote system.",
+      "imports": [],
+      "name": "fetch_remote_stock",
+      "node_type": null,
+      "parameters": [],
+      "parent": "module",
+      "return_type": null,
+      "symbol_type": "function"
+    },
+    "chunk_id": "<id:3>",
+    "chunk_type": "function",
+    "code": "async def fetch_remote_stock(sku: str, delay: float = 0.0) -> int:\n    \"\"\"Pretend to fetch stock from a remote system.\"\"\"\n\n    def _parse(payload: str) -> int:\n        return int(payload)\n\n    await asyncio.sleep(delay)\n    return _parse(\"42\")",
+    "embedding": null,
+    "embedding_model": null,
+    "file_path": "inventory/service.py",
+    "hierarchy": {
+      "children_ids": [],
+      "depth": 1,
+      "is_extracted": false,
+      "is_primary": true,
+      "lineage": [
+        "<id:0>"
+      ],
+      "parent_id": "<id:0>",
+      "sibling_index": 2
+    },
+    "language": "python",
+    "metadata": {},
+    "span": {
+      "char_count": null,
+      "end_byte": 936,
+      "end_line": 38,
+      "start_byte": 693,
+      "start_line": 31
+    }
+  }
+]

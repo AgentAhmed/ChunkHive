@@ -1,0 +1,48 @@
+[
+  {
+    "ai_analysis": null,
+    "ast": {
+      "decorators": [],
+      "docstring": null,
+      "imports": [],
+      "name": "settings.json",
+      "node_type": null,
+      "parameters": [],
+      "parent": null,
+      "return_type": null,
+      "symbol_type": "configuration"
+    },
+    "chunk_id": "<id:0>",
+    "chunk_type": "configuration",
+    "code": "{\n  \"version\": 1,\n  \"features\": {\n    \"restock\": true,\n    \"reports\": false\n  },\n  \"regions\": [\n    \"eu\",\n    \"us\"\n  ]\n}",
+    "embedding": null,
+    "embedding_model": null,
+    "file_path": "settings.json",
+    "hierarchy": {
+      "children_ids": [],
+      "depth": 0,
+      "is_extracted": false,
+      "is_primary": true,
+      "lineage": [],
+      "parent_id": null,
+      "sibling_index": 0
+    },
+    "language": "json",
+    "metadata": {
+      "config_keys": [
+        "version",
+        "features",
+        "regions"
+      ],
+      "file_type": "json_configuration",
+      "is_valid_json": true
+    },
+    "span": {
+      "char_count": 120,
+      "end_byte": null,
+      "end_line": 11,
+      "start_byte": null,
+      "start_line": 1
+    }
+  }
+]

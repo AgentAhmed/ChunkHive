@@ -1,0 +1,19 @@
+[
+  {
+    "chunk_id": "<id:0>",
+    "chunk_index": 0,
+    "chunk_type": "text",
+    "content": "warehouse:\n  name: main\n  capacity: 100\nlogging:\n  level: INFO\n  handlers:\n    - console\n    - file",
+    "language": "markdown",
+    "metadata": {
+      "heading": null,
+      "heading_level": null,
+      "heading_path": null,
+      "line_end": 8,
+      "line_start": 1
+    },
+    "source": "documentation",
+    "source_name": "config.yaml",
+    "source_url": null
+  }
+]
