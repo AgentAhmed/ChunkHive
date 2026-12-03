@@ -1,0 +1,8 @@
+warehouse:
+  name: main
+  capacity: 100
+logging:
+  level: INFO
+  handlers:
+    - console
+    - file

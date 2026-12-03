@@ -1,0 +1,46 @@
+[
+  {
+    "ai_analysis": null,
+    "ast": {
+      "decorators": [],
+      "docstring": null,
+      "imports": [],
+      "name": "requirements.txt",
+      "node_type": null,
+      "parameters": [],
+      "parent": null,
+      "return_type": null,
+      "symbol_type": "configuration"
+    },
+    "chunk_id": "<id:0>",
+    "chunk_type": "configuration",
+    "code": "requests>=2.0\npyyaml==6.0.1\n",
+    "embedding": null,
+    "embedding_model": null,
+    "file_path": "requirements.txt",
+    "hierarchy": {
+      "children_ids": [],
+      "depth": 0,
+      "is_extracted": false,
+      "is_primary": true,
+      "lineage": [],
+      "parent_id": null,
+      "sibling_index": 0
+    },
+    "language": "pip",
+    "metadata": {
+      "dependencies": [
+        "requests",
+        "pyyaml"
+      ],
+      "file_type": "requirements.txt"
+    },
+    "span": {
+      "char_count": 28,
+      "end_byte": null,
+      "end_line": 3,
+      "start_byte": null,
+      "start_line": 1
+    }
+  }
+]

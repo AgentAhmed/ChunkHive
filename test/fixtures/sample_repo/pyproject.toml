@@ -1,0 +1,7 @@
+[project]
+name = "inventory"
+version = "0.1.0"
+dependencies = ["requests>=2.0"]
+
+[tool.inventory]
+capacity = 100

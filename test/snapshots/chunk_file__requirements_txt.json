@@ -1,0 +1,19 @@
+[
+  {
+    "chunk_id": "<id:0>",
+    "chunk_index": 0,
+    "chunk_type": "text",
+    "content": "requests>=2.0\npyyaml==6.0.1",
+    "language": "markdown",
+    "metadata": {
+      "heading": null,
+      "heading_level": null,
+      "heading_path": null,
+      "line_end": 2,
+      "line_start": 1
+    },
+    "source": "documentation",
+    "source_name": "requirements.txt",
+    "source_url": null
+  }
+]

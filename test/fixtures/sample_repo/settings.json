@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "features": {"restock": true, "reports": false},
+  "regions": ["eu", "us"]
+}

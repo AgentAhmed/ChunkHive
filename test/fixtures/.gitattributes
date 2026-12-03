@@ -1,0 +1,2 @@
+# Snapshot fixtures must have identical bytes on every OS (byte spans are pinned).
+* -text

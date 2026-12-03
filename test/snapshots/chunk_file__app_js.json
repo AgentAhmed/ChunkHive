@@ -1,0 +1,154 @@
+[
+  {
+    "ai_analysis": null,
+    "ast": {
+      "decorators": [],
+      "docstring": null,
+      "imports": [],
+      "name": "Cart",
+      "node_type": null,
+      "parameters": [],
+      "parent": null,
+      "return_type": null,
+      "symbol_type": "class"
+    },
+    "chunk_id": "<id:0>",
+    "chunk_type": "class",
+    "code": "class Cart {\n  constructor() {\n    this.items = [];\n  }\n\n  add(item) {\n    this.items.push(item);\n  }\n}",
+    "embedding": null,
+    "embedding_model": null,
+    "file_path": "app.js",
+    "hierarchy": {
+      "children_ids": [],
+      "depth": 2,
+      "is_extracted": false,
+      "is_primary": true,
+      "lineage": [],
+      "parent_id": null,
+      "sibling_index": 0
+    },
+    "language": "javascript",
+    "metadata": {},
+    "span": {
+      "char_count": null,
+      "end_byte": 193,
+      "end_line": 12,
+      "start_byte": 90,
+      "start_line": 4
+    }
+  },
+  {
+    "ai_analysis": null,
+    "ast": {
+      "decorators": [],
+      "docstring": null,
+      "imports": [],
+      "name": "constructor",
+      "node_type": null,
+      "parameters": [],
+      "parent": "<id:0>",
+      "return_type": null,
+      "symbol_type": "method"
+    },
+    "chunk_id": "<id:1>",
+    "chunk_type": "method",
+    "code": "constructor() {\n    this.items = [];\n  }",
+    "embedding": null,
+    "embedding_model": null,
+    "file_path": "app.js",
+    "hierarchy": {
+      "children_ids": [],
+      "depth": 4,
+      "is_extracted": false,
+      "is_primary": true,
+      "lineage": [],
+      "parent_id": "<id:0>",
+      "sibling_index": 0
+    },
+    "language": "javascript",
+    "metadata": {},
+    "span": {
+      "char_count": null,
+      "end_byte": 145,
+      "end_line": 7,
+      "start_byte": 105,
+      "start_line": 5
+    }
+  },
+  {
+    "ai_analysis": null,
+    "ast": {
+      "decorators": [],
+      "docstring": null,
+      "imports": [],
+      "name": "add",
+      "node_type": null,
+      "parameters": [],
+      "parent": "<id:0>",
+      "return_type": null,
+      "symbol_type": "method"
+    },
+    "chunk_id": "<id:2>",
+    "chunk_type": "method",
+    "code": "add(item) {\n    this.items.push(item);\n  }",
+    "embedding": null,
+    "embedding_model": null,
+    "file_path": "app.js",
+    "hierarchy": {
+      "children_ids": [],
+      "depth": 4,
+      "is_extracted": false,
+      "is_primary": true,
+      "lineage": [],
+      "parent_id": "<id:0>",
+      "sibling_index": 0
+    },
+    "language": "javascript",
+    "metadata": {},
+    "span": {
+      "char_count": null,
+      "end_byte": 191,
+      "end_line": 11,
+      "start_byte": 149,
+      "start_line": 9
+    }
+  },
+  {
+    "ai_analysis": null,
+    "ast": {
+      "decorators": [],
+      "docstring": null,
+      "imports": [],
+      "name": "total",
+      "node_type": null,
+      "parameters": [],
+      "parent": null,
+      "return_type": null,
+      "symbol_type": "function"
+    },
+    "chunk_id": "<id:3>",
+    "chunk_type": "function",
+    "code": "function total(cart) {\n  return cart.items.reduce((sum, i) => sum + i.price, 0);\n}",
+    "embedding": null,
+    "embedding_model": null,
+    "file_path": "app.js",
+    "hierarchy": {
+      "children_ids": [],
+      "depth": 1,
+      "is_extracted": false,
+      "is_primary": true,
+      "lineage": [],
+      "parent_id": null,
+      "sibling_index": 0
+    },
+    "language": "javascript",
+    "metadata": {},
+    "span": {
+      "char_count": null,
+      "end_byte": 277,
+      "end_line": 16,
+      "start_byte": 195,
+      "start_line": 14
+    }
+  }
+]
