@@ -1,6 +1,6 @@
 # ChunkHive
 
-[![PyPI version](https://img.shields.io/pypi/v/chunkhive.svg)](https://pypi.org/project/chunkhive/)
+[![Python](https://img.shields.io/badge/python-%E2%89%A53.10-blue.svg)](https://pypi.org/project/chunkhive/)
 [![Python](https://img.shields.io/pypi/pyversions/chunkhive.svg)](https://pypi.org/project/chunkhive/)
 [![Downloads](https://static.pepy.tech/badge/chunkhive/month)](https://pepy.tech/project/chunkhive)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
